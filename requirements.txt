@@ -1,0 +1,7 @@
+gymnasium[atari]
+ale-py
+opencv-python
+numpy
+torch
+matplotlib
+imageio
